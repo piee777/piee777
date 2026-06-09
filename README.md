@@ -159,7 +159,7 @@ Building a comprehensive health application that leverages **data analytics** an
   <a href="https://www.linkedin.com/in/benaissa-adel-01188b3a1">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/>
   </a>
-  <a href="mailto:adel.benaissa@email.com">
+  <a href="mailto:bensadelfy@email.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/>
   </a>
   <a href="https://github.com/piee777">
