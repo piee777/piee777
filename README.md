@@ -16,14 +16,14 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
 Founder & full-stack developer helping **startups and product teams** turn ideas into real products. I bring a full-stack perspective with expertise in data analytics, web development, and user-centered design — whether it's a HealthTech platform, a SaaS tool, or anything in between.
 
-- 🔭 **Currently:** Helping startups build, launch & scale
-- 🌱 **Deep in:** Advanced data analysis & scalable architectures
-- 💡 **Philosophy:** Data-driven decisions meet human-centered design
-- ⚡ **Fun fact:** I speak three languages: code, data, and design
+- **Currently:** Helping startups build, launch & scale
+- **Deep in:** Advanced data analysis & scalable architectures
+- **Philosophy:** Data-driven decisions meet human-centered design
+- **Fun fact:** I speak three languages: code, data, and design
 
 ---
 
@@ -106,7 +106,7 @@ I partner with founders and early-stage teams to:
 
 ---
 
-### ✨ What I'm Working On
+###  What I'm Working On recently
 
 > **HealthTech App** — Transforming healthcare through intelligent data analysis and intuitive user experiences.
 >
@@ -118,7 +118,7 @@ I partner with founders and early-stage teams to:
 
 ---
 
-### 📫 Let's Connect
+###  Let's Connect
 
 <p align="center">
   <i>Working with startups · Building products · Open to interesting conversations</i>
