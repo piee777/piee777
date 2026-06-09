@@ -1,44 +1,206 @@
-# Piee777
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0d1117,50:6f42c1,100:0d1117&height=280§ion=header&text=Benaissa%20Adel&fontSize=65&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Founder%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Data%20%E2%80%A2%20Design&descAlignY=55&descAlign=50" width="100%"/>
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=500&color=6F42C1¢er=true&vCenter=true&width=600&lines=Benaissa+Adel;Founder+%26+Full-Stack+Developer;Data+Analyst+%26+UI%2FUX+Designer;Building+HealthTech+Products" alt="Typing SVG" />
+  <br><br>
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/benaissa-adel-01188b3a1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:adel.benaissa@email.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/piee777"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=piee777&label=Visitors&color=6f42c1&style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/-Founder-6F42C1?style=flat-square" />
+  <img src="https://img.shields.io/badge/-Full--Stack_Developer-0366D6?style=flat-square" />
+  <img src="https://img.shields.io/badge/-Data_Analyst-28A745?style=flat-square" />
+  <img src="https://img.shields.io/badge/-UI%2FUX_Designer-D73A49?style=flat-square" />
 </p>
-
-<br>
-
-> *"I build products where health meets technology — turning data into decisions and ideas into impact."*
 
 <br>
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
+
+## turning ideas into impact — with code, data & design
+
+</div>
+
+<br>
 
 <table>
 <tr>
-<td width="65%">
+<td width="60%" valign="top">
 
-**Founder** of a HealthTech startup · **Full-Stack Developer** · **Data Analyst** · **UI/UX Designer**
+### 👋 hey there
 
-I bridge the gap between **engineering, data science, and design** to build products that solve real healthcare problems. From architecting backend systems to crafting pixel-perfect interfaces, I own the full delivery pipeline.
+I'm the **founder of a HealthTech startup** — I build products that sit at the intersection of **healthcare, technology, and human experience**.
 
-- 🔭 **Building:** HealthTech platform for smarter patient care
-- 📊 **Working with:** Python, JavaScript, React, Node.js, SQL
-- 🎨 **Designing in:** Figma, prototyping, user-centered workflows
-- 🌱 **Exploring:** Scalable architecture & advanced analytics
-- 💬 **Ask me about:** HealthTech, data viz, startup building
+With a full-stack engineering mindset, a data-driven approach, and an eye for design, I take ideas from zero to launch. I don't just ship code — I ship solutions that make a real difference in people's lives.
+
+<br>
+
+**currently building:** a health platform that uses data to improve patient care<br>
+**based in:** Algeria<br>
+**working with:** Python · JavaScript · React · Node.js · Flutter · Figma
 
 </td>
-<td width="35%" align="center">
+<td width="40%" valign="top" align="center">
 
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="35">
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="35">
+<br><br>
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="40" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="40" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="40" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="40" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="40" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Flutter-Dark.svg" width="40" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Django.svg" width="40" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="40" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg" width="40" />
+
+</td>
+</tr>
+</table>
+
+<br>
+
+---
+
+<div align="center">
+
+## what i do
+
+</div>
+
+<br>
+
+<table>
+<tr>
+<th align="center">🧬 healthtech</th>
+<th align="center">💻 full-stack</th>
+<th align="center">📊 data</th>
+<th align="center">🎨 design</th>
+</tr>
+<tr>
+<td align="center">
+  <br>
+  building platforms<br>that improve<br>healthcare outcomes
+  <br><br>
+  <sub>product strategy<br>architecture</sub>
+  <br><br>
+</td>
+<td align="center">
+  <br>
+  end-to-end apps<br>from database<br>to polished UI
+  <br><br>
+  <sub>react · node · python<br>flutter · postgres</sub>
+  <br><br>
+</td>
+<td align="center">
+  <br>
+  turning raw data<br>into actionable<br>insights
+  <br><br>
+  <sub>python · pandas · sql<br>tableau · bi</sub>
+  <br><br>
+</td>
+<td align="center">
+  <br>
+  human-centered<br>interfaces that<br>people love
+  <br><br>
+  <sub>figma · prototyping<br>design systems</sub>
+  <br><br>
+</td>
+</tr>
+</table>
+
+<br>
+
+---
+
+## 🔧 stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,django,flutter,laravel,postgres,mongodb,mysql,supabase,docker,figma,linux,git,githubactions&perline=9" />
+</p>
+
+<br>
+
+---
+
+## 📈 stats
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=piee777&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=0d1117" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=piee777&layout=compact&theme=radical&hide_border=true&langs_count=8&bg_color=0d1117" />
+</p>
+
+<p align="center">
+  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=piee777&theme=radical&hide_border=true&background=0d1117" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=piee777&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=15&margin-h=15" />
+</p>
+
+<br>
+
+---
+
+## 🏥 flagship project
+
+<table>
+<tr>
+<td width="70%" valign="top">
+
+### HealthTech Platform
+
+A comprehensive health application that uses **data analytics & smart UX** to improve patient outcomes.
+
+- real-time health data dashboards
+- AI-powered patient insights
+- intuitive, accessible interface
+- privacy-first architecture
+
+`react` `node.js` `python` `postgresql` `figma`
+
+</td>
+<td width="30%" align="center" valign="middle">
+
+<br><br>
+🔒 *private repo*<br><br>
+<img src="https://img.shields.io/badge/status-in%20development-6f42c1?style=flat-square&labelColor=0d1117" /><br>
+<img src="https://img.shields.io/badge/sector-healthtech-brightgreen?style=flat-square&labelColor=0d1117" />
+
+</td>
+</tr>
+</table>
+
+<br>
+
+---
+
+## 📬 connect
+
+<p align="center">
+  <i>collaborations · healthtech ideas · code & design chat</i>
+  <br><br>
+  <a href="https://www.linkedin.com/in/benaissa-adel-01188b3a1"><img src="https://img.shields.io/badge/linked-in-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
+  <a href="mailto:adel.benaissa@email.com"><img src="https://img.shields.io/badge/email-me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" /></a>
+  <a href="https://github.com/piee777"><img src="https://img.shields.io/badge/github-piee777-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
+  <img src="https://komarev.com/ghpvc/?username=piee777&label=views&color=6f42c1&style=for-the-badge" />
+</p>
+
+<br>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<br>
+
+<p align="center">
+  <b>benaissa adel</b><br>
+  <sub>building at the intersection of health, data & design</sub>
+</p>
 <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="35">
 <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="35">
 <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="35">
