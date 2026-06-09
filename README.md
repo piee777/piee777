@@ -1,50 +1,157 @@
 <div align="center">
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=500&color=6F42C1¢er=true&vCenter=true&width=600&lines=Benaissa+Adel;Founder+%26+Full-Stack+Developer;Data+Analyst+%26+UI%2FUX+Designer;Building+HealthTech+Products" alt="Typing SVG" />
-  <br><br>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:7C3AED&height=200§ion=header&text=Benaissa+Adel&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=50" width="100%" />
+  <br/><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3500&pause=800&color=7C3AED¢er=true&vCenter=true&width=600&lines=Founder+%26+Full-Stack+Developer;Helping+startups+build+%26+scale;Turning+data+into+product+decisions;Designing+experiences+that+matter" alt="headline" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/benaissa-adel-01188b3a1"><img src="https://img.shields.io/badge/-linkedin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:adel.benaissa@email.com"><img src="https://img.shields.io/badge/-email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/piee777"><img src="https://img.shields.io/badge/-github-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=piee777&label=views&color=7C3AED&style=flat-square" />
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-Founder-6F42C1?style=flat-square" />
-  <img src="https://img.shields.io/badge/-Full--Stack_Developer-0366D6?style=flat-square" />
-  <img src="https://img.shields.io/badge/-Data_Analyst-28A745?style=flat-square" />
-  <img src="https://img.shields.io/badge/-UI%2FUX_Designer-D73A49?style=flat-square" />
-</p>
-
-<br>
+<br/>
+<br/>
 
 ---
 
-<div align="center">
-
-## turning ideas into impact — with code, data & design
-
-</div>
-
-<br>
+<br/>
 
 <table>
-<tr>
-<td width="60%" valign="top">
+  <tr>
+    <td width="50%" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api?username=piee777&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=7C3AED&icon_color=7C3AED&rank_icon=github&hide=contribs" />
+    </td>
+    <td width="50%" valign="middle">
+      <p><b>hi, i'm adel</b></p>
+      <p>i help startups and founders turn ideas into real products — from the first line of code to launch. whether it's building a healthtech platform, designing a user experience, or making sense of your data, i bring both the technical depth and the product mindset to make it happen.</p>
+      <p><sub>⚡ full-stack · data · design · product</sub></p>
+    </td>
+  </tr>
+</table>
 
-### 👋 hey there
+<br/>
 
-I'm the **founder of a HealthTech startup** — I build products that sit at the intersection of **healthcare, technology, and human experience**.
+---
 
-With a full-stack engineering mindset, a data-driven approach, and an eye for design, I take ideas from zero to launch. I don't just ship code — I ship solutions that make a real difference in people's lives.
+<br/>
 
-<br>
+## what i do
 
-**currently building:** a health platform that uses data to improve patient care<br>
-**based in:** Algeria<br>
-**working with:** Python · JavaScript · React · Node.js · Flutter · Figma
+<br/>
 
-</td>
-<td width="40%" valign="top" align="center">
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <br/>
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="35" /><br/><br/>
+      <b>startup building</b><br/><br/>
+      <sub>from zero to launch<br/>strategy, tech & execution</sub><br/><br/>
+    </td>
+    <td align="center" width="25%">
+      <br/>
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="35" /><br/><br/>
+      <b>full-stack dev</b><br/><br/>
+      <sub>react · node · python<br/>flutter · postgres</sub><br/><br/>
+    </td>
+    <td align="center" width="25%">
+      <br/>
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="35" /><br/><br/>
+      <b>data analytics</b><br/><br/>
+      <sub>insights · dashboards<br/>python · sql · bi</sub><br/><br/>
+    </td>
+    <td align="center" width="25%">
+      <br/>
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Artist%20Palette.png" width="35" /><br/><br/>
+      <b>ui/ux design</b><br/><br/>
+      <sub>figma · prototyping<br/>user research · systems</sub><br/><br/>
+    </td>
+  </tr>
+</table>
 
-<br><br>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="40" />
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="40" />
+<br/>
+
+---
+
+<br/>
+
+## tech
+
+<br/>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?perline=12&i=js,ts,react,nextjs,nodejs,python,django,flutter,laravel,postgres,mongodb,mysql" />
+  <br/>
+  <img src="https://skillicons.dev/icons?perline=12&i=supabase,docker,figma,linux,git,githubactions,vscode" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+## featured work
+
+<br/>
+
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <h3>healthtech platform</h3>
+      <p><sub>data-driven healthcare application improving patient outcomes through analytics & design</sub></p>
+      <p>
+        <img src="https://img.shields.io/badge/-react-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/-node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/-python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/-postgresql-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/-figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+      </p>
+      <p>🔒 private repo</p>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/Status-Development-7C3AED?style=for-the-badge&labelColor=0d1117" /><br/>
+      <img src="https://img.shields.io/badge/Sector-HealthTech-10B981?style=for-the-badge&labelColor=0d1117" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+<br/>
+
+## languages
+
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piee777&layout=compact&theme=radical&hide_border=true&langs_count=6&bg_color=0d1117&title_color=7C3AED" width="60%" />
+</p>
+
+<br/>
+
+---
+
+<br/>
+
+## connect
+
+<br/>
+
+<p align="center">
+  <sub>working with startups · building products · open to interesting conversations</sub>
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/benaissa-adel-01188b3a1"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
+  <a href="mailto:adel.benaissa@email.com"><img src="https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" /></a>
+  <a href="https://github.com/piee777"><img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,100:0d1117&height=100§ion=footer" width="100%" />
+</p>
 <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="40" />
 <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="40" />
 <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="40" />
