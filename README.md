@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200§ion=header&text=Benaissa%20Adel&fontSize=60&fontColor=fff&animation=fadeIn" width="100%"/>
 </div>
 
-<h1 align="center">👋 Founder & Full Stack Developer</h1>
+<h1 align="center"> Founder & Full Stack Developer</h1>
 
 <p align="center">
   <b>Helping Startups Build & Scale | Data Analyst | UI/UX Designer</b>
