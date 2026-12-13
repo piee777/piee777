@@ -112,16 +112,7 @@ I partner with founders and early-stage teams to:
 
 ---
 
-###  Let's Connect
 
-<p align="center">
-  <i>Working with startups · Building products · Open to interesting conversations</i>
-  <br><br>
-  <a href="mailto:adel.benaissa@email.com"><img src="https://img.shields.io/badge/Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/benaissa-adel-01188b3a1"><img src="https://img.shields.io/badge/Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
-
----
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120§ion=footer" width="100%"/>
